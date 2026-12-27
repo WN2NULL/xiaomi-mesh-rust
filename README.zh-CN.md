@@ -79,4 +79,4 @@ python3 mesh_poc.py --self-test
 
 ## 许可证
 
-MIT —— 见 [LICENSE](LICENSE)。
+MITNC-1.0（MIT + NO CLAUDE）—— 见 [LICENSE](LICENSE)。
