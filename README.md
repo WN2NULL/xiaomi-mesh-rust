@@ -1,5 +1,7 @@
 # xiaomi-mesh
 
+[中文说明](README.zh-CN.md)
+
 Control a Xiaomi BLE Mesh power strip (`qmi.plug.psv3`) from a Linux
 host's local Bluetooth adapter (e.g. a Raspberry Pi running Home
 Assistant OS) via Raw HCI advertising — no ESP32, no GATT proxy, no
