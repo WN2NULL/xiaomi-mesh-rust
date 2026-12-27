@@ -1,0 +1,12 @@
+[package]
+name = "xiaomi-mesh"
+version = "0.1.0"
+edition = "2021"
+description = "Xiaomi BLE Mesh power-strip control via Linux Raw HCI (Rust port of mesh_poc.py, zero dependencies)"
+
+[dependencies]
+# Intentionally empty: AES-128/CCM/CMAC, JSON, flock and HCI raw socket
+# are implemented with std + direct libc FFI (extern "C"), no crates.
+
+[profile.release]
+opt-level = 2
